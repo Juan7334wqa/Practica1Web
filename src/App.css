@@ -1,0 +1,13 @@
+
+.TituloPequeno {
+    display: flex;
+    justify-content: center;
+
+    
+}
+
+
+.TituloGrande {
+    display: flex;
+    justify-content: center;
+}

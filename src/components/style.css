@@ -1,0 +1,23 @@
+.mainContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+}
+
+.characterDataContainer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: center;
+
+    width: 45vw;
+    height: 30vw;
+
+    background-color: royalblue;
+    color: white;
+
+    border: 10;
+}
+
